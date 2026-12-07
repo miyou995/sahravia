@@ -301,6 +301,17 @@ figure{margin:0;overflow:hidden}
 .closing .eyebrow::after{content:"";width:28px;height:1px;background:currentColor}
 @media (max-width:1000px){.name-meaning{grid-template-columns:1fr;gap:30px}}
 @media (max-width:720px){.intro-cols{grid-template-columns:1fr;gap:24px}.name-meaning{margin-top:60px;padding-top:50px}.closing{margin-top:70px}}
+
+/* Address & phone */
+.contact-info,.foot-contact{font-style:normal;display:grid;gap:18px;margin-top:34px}
+.contact-info div,.foot-contact div{display:flex;gap:14px;align-items:flex-start;line-height:1.6}
+.contact-info svg,.foot-contact svg{flex:none;margin-top:3px;color:var(--clay)}
+.foot-contact{margin-top:26px;gap:14px;font-size:14px}
+.foot-contact svg{color:var(--d1)}
+.contact-info a,.foot-contact a{text-decoration:none;font-weight:600}
+.contact-info a:hover,.foot-contact a:hover{color:var(--clay);text-decoration:underline}
+.foot-contact a:hover{color:var(--d1)}
+.contact-info{font-size:16px}
 </style>
 </head>
 <body>
@@ -575,6 +586,10 @@ figure{margin:0;overflow:hidden}
       <h2>Tell us your desert dream.</h2>
       <p class="lead">Prepare your enquiry for a future introduction to a licensed local operator.</p>
       <span class="preview">Preview: this form does not send or store your information.</span>
+      <address class="contact-info">
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Calle Marina Alta, 6<br>Escalera 2, Puerta 4<br>46015 Valencia, Spain</span></div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span><a href="tel:+34619917160">+34 619 91 71 60</a></span></div>
+      </address>
     </div>
     <form id="f" class="reveal d1">
       <label>Expedition<select id="route"><option>Tadrart Rouge</option><option>Tikoubaouine</option><option>Sefar</option></select></label>
@@ -608,6 +623,10 @@ figure{margin:0;overflow:hidden}
           <a href="#expeditions">Expeditions</a><a href="#explore">Ways to Explore</a><a href="#stays">Desert Stays</a><a href="#algiers">Algiers</a><a href="#guide">Travel Guide</a><a href="#story">Our Story</a><a href="#contact">Enquire</a>
         </div>
         <p class="foot-about">Discover the extraordinary landscapes and timeless heritage of the Algerian Sahara through authentic experiences, in collaboration with licensed local travel partners.</p>
+        <address class="foot-contact">
+          <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Calle Marina Alta, 6<br>Escalera 2, Puerta 4<br>46015 Valencia, Spain</span></div>
+          <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span><a href="tel:+34619917160">+34 619 91 71 60</a></span></div>
+        </address>
       </div>
     </div>
     <div class="foot-bottom">
