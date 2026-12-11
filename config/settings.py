@@ -35,7 +35,10 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    # WhiteNoise answers static files itself (pre-compressed with Brotli/gzip),
+    # so GZip below only compresses the HTML pages.
     "whitenoise.middleware.WhiteNoiseMiddleware",
+    "django.middleware.gzip.GZipMiddleware",
     "django.middleware.locale.LocaleMiddleware",
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
@@ -130,8 +133,8 @@ X_FRAME_OPTIONS = "DENY"
 SECURE_CSP = {
     "default-src": [CSP.SELF],
     "img-src": [CSP.SELF, "data:"],
-    "style-src": [CSP.SELF, "https://fonts.googleapis.com"],
-    "font-src": [CSP.SELF, "https://fonts.gstatic.com"],
+    "style-src": [CSP.SELF],
+    "font-src": [CSP.SELF],
     "script-src": [CSP.SELF, "https://challenges.cloudflare.com"],
     "frame-src": ["https://challenges.cloudflare.com"],
     "connect-src": [CSP.SELF],

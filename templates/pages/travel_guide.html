@@ -1,7 +1,8 @@
 {% extends "base.html" %}
-{% load i18n static %}
+{% load i18n static site_tags %}
 {% block title %}{% translate "Travel guide" %}{% endblock %}
 {% block description %}{% translate "What to know before a Sahara journey in Algeria: season, fitness, visa on arrival and planning." %}{% endblock %}
+{% block head %}{% preload_photo 'images/guide-bouhediane.jpg' %}{% endblock %}
 {% block content %}
 {% translate "Travel guide" as eyebrow %}{% translate "Before you go." as t %}
 {% include "includes/page_hero.html" with image="images/guide-bouhediane.jpg" alt="" eyebrow=eyebrow title=t short=True %}
@@ -9,7 +10,7 @@
 <section class="tight-top">
   <div class="wrap guide">
     <div class="head reveal"><div><div class="eyebrow">{% translate "Questions and answers" %}</div><h2>{% translate "Good to know." %}</h2>
-      <figure class="guide-img"><img src="{% static 'images/guide-bouhediane.jpg' %}" alt="{% translate 'Dunes and sandstone at Bouhediane, Tadrart Rouge' %}" loading="lazy" decoding="async"></figure></div></div>
+      <figure class="guide-img">{% translate 'Dunes and sandstone at Bouhediane, Tadrart Rouge' as guide_alt %}{% photo 'images/guide-bouhediane.jpg' guide_alt 'half' %}</figure></div></div>
     <div class="reveal d1">
       {% include "includes/faq.html" with items=faq open_first=True %}
       <p class="guide-end">{% translate "Send us your dates and we plan the rest with you." %}</p>

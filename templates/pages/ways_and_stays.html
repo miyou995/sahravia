@@ -1,7 +1,8 @@
 {% extends "base.html" %}
-{% load i18n static %}
+{% load i18n static site_tags %}
 {% block title %}{% translate "Ways and stays" %}{% endblock %}
 {% block description %}{% translate "Travel by 4×4, with a camel caravan or on foot, and sleep in a wild bivouac or a desert base camp." %}{% endblock %}
+{% block head %}{% preload_photo 'images/way-camel.jpg' %}{% endblock %}
 {% block content %}
 {% translate "Ways and stays" as eyebrow %}{% translate "How you move," as t %}{% translate "where you sleep." as t_em %}{% translate "There are three ways to cross the desert and two ways to spend the night. Each journey page shows which ones fit that route." as lead %}
 {% include "includes/page_hero.html" with image="images/way-camel.jpg" alt="" eyebrow=eyebrow title=t title_em=t_em lead=lead short=True %}
@@ -12,7 +13,7 @@
     <div class="rows">
       {% for w in ways %}
       <article class="row reveal{% if forloop.counter|divisibleby:2 %} flip{% endif %}">
-        <figure class="row-img"><img src="{% static w.image %}" alt="{{ w.alt }}" loading="lazy" decoding="async"></figure>
+        <figure class="row-img">{% photo w.image w.alt "row" %}</figure>
         <div class="row-text">
           <span class="n">{{ w.numeral }}</span>
           <h3>{{ w.name }}</h3>
@@ -32,7 +33,7 @@
     <div class="split">
       {% for s in stays %}
       <article class="stay reveal{% if forloop.counter0 %} d1{% endif %}">
-        <figure class="stay-img"><img src="{% static s.image %}" alt="{{ s.alt }}" loading="lazy" decoding="async"></figure>
+        <figure class="stay-img">{% photo s.image s.alt "stay" %}</figure>
         <div><span class="tag">{{ s.tag }}</span><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div>
       </article>
       {% endfor %}

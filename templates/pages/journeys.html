@@ -1,7 +1,8 @@
 {% extends "base.html" %}
-{% load i18n static %}
+{% load i18n static site_tags %}
 {% block title %}{% translate "Journeys" %}{% endblock %}
 {% block description %}{% translate "Compare the three SAHRAVIA journeys: Tadrart Rouge, Tikoubaouine and Sefar." %}{% endblock %}
+{% block head %}{% preload_photo 'images/tadrart-rouge.jpg' %}{% endblock %}
 {% block content %}
 {% translate "Journeys" as eyebrow %}{% translate "Three journeys," as t %}{% translate "all from Djanet." as t_em %}{% translate "Each route starts and ends in Djanet. Pick the one that fits your pace, or ask us to help you choose." as lead %}
 {% include "includes/page_hero.html" with image="images/tadrart-rouge.jpg" alt="" eyebrow=eyebrow title=t title_em=t_em lead=lead short=True %}

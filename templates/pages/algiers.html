@@ -1,8 +1,9 @@
 {% extends "base.html" %}
-{% load i18n static %}
+{% load i18n static site_tags %}
 {% block title %}{% translate "Algiers extension" %}{% endblock %}
 {% block description %}{% translate "Add two days in Algiers to your Sahara journey: the Casbah, the white city and Algerian food." %}{% endblock %}
 {% block og_image %}{% static 'images/algiers-casbah.jpg' %}{% endblock %}
+{% block head %}{% preload_photo 'images/algiers-casbah.jpg' %}{% endblock %}
 {% block content %}
 {% translate "Optional two-day extension" as eyebrow %}{% translate "From the Sahara to the" as t %}{% translate "Mediterranean." as t_em %}
 {% include "includes/page_hero.html" with image="images/algiers-casbah.jpg" alt="" eyebrow=eyebrow title=t title_em=t_em short=True %}

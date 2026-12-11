@@ -15,7 +15,8 @@
     <p>{% translate "When you send the enquiry form, we receive your name, email, phone number if given, and the trip details you chose. We use them only to answer your enquiry and to prepare your trip with a local operator. The operator receives them only if you ask us to go ahead." %}</p>
     <p>{% translate "This website does not store the form in a database. The enquiry arrives as an email in our mailbox. We keep it while we are in contact with you and delete it when it is no longer needed." %}</p>
     <p>{% translate "The legal basis is your consent and the steps you ask us to take before a contract. You can ask to see, correct or delete your data at any time by writing to us. You can also complain to the Spanish data protection authority, the AEPD, at aepd.es." %}</p>
-    <p>{% translate "The site uses no advertising or tracking cookies. A technical cookie protects the form against forgery. Fonts load from Google Fonts." %}</p>
+    <p>{% translate "The site uses no advertising or tracking cookies. A technical cookie protects the form against forgery. Fonts and images load from this website only." %}</p>
+    {% if turnstile_site_key %}<p>{% translate "The enquiry form uses Cloudflare Turnstile to tell people from bots. Cloudflare receives your IP address for this check." %}</p>{% endif %}
 
     <h2 class="h3" id="credits">{% translate "Photo credits" %}</h2>
     <p>{% translate "Photos from Wikimedia Commons, used under the licences shown. Some images were resized and cropped." %}</p>

@@ -1,8 +1,8 @@
-{% load i18n static %}
+{% load i18n static site_tags %}
 <article class="card reveal{% if delay %} d{{ delay }}{% endif %}">
   <a class="card-link" href="{% url 'website:journey' j.slug %}">
     <div class="art">
-      <img src="{% static j.image %}" alt="{{ j.alt }}" loading="lazy" decoding="async">
+      {% photo j.image j.alt "card" %}
       <span class="num">{{ j.num }}</span>
     </div>
     <div class="card-body">

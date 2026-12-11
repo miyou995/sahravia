@@ -1,0 +1,119 @@
+{
+ "images/algiers-casbah.jpg": {
+  "files": {
+   "480": "images/opt/algiers-casbah-480.webp",
+   "960": "images/opt/algiers-casbah-960.webp",
+   "1200": "images/opt/algiers-casbah-1200.webp",
+   "1600": "images/opt/algiers-casbah-1600.webp"
+  },
+  "height": 1067,
+  "width": 1600
+ },
+ "images/guide-bouhediane.jpg": {
+  "files": {
+   "480": "images/opt/guide-bouhediane-480.webp",
+   "960": "images/opt/guide-bouhediane-960.webp",
+   "1200": "images/opt/guide-bouhediane-1200.webp",
+   "1536": "images/opt/guide-bouhediane-1536.webp"
+  },
+  "height": 1024,
+  "width": 1536
+ },
+ "images/hero-dunes.jpg": {
+  "files": {
+   "480": "images/opt/hero-dunes-480.webp",
+   "960": "images/opt/hero-dunes-960.webp",
+   "1200": "images/opt/hero-dunes-1200.webp",
+   "1600": "images/opt/hero-dunes-1600.webp"
+  },
+  "height": 1800,
+  "width": 2400
+ },
+ "images/sefar.jpg": {
+  "files": {
+   "480": "images/opt/sefar-480.webp",
+   "960": "images/opt/sefar-960.webp",
+   "1200": "images/opt/sefar-1200.webp",
+   "1600": "images/opt/sefar-1600.webp"
+  },
+  "height": 1094,
+  "width": 1600
+ },
+ "images/stay-bivouac.jpg": {
+  "files": {
+   "480": "images/opt/stay-bivouac-480.webp",
+   "960": "images/opt/stay-bivouac-960.webp",
+   "1200": "images/opt/stay-bivouac-1200.webp",
+   "1600": "images/opt/stay-bivouac-1600.webp"
+  },
+  "height": 900,
+  "width": 1600
+ },
+ "images/stay-camp.jpg": {
+  "files": {
+   "480": "images/opt/stay-camp-480.webp",
+   "960": "images/opt/stay-camp-960.webp",
+   "1024": "images/opt/stay-camp-1024.webp"
+  },
+  "height": 768,
+  "width": 1024
+ },
+ "images/story-nomad.jpg": {
+  "files": {
+   "480": "images/opt/story-nomad-480.webp",
+   "960": "images/opt/story-nomad-960.webp",
+   "1200": "images/opt/story-nomad-1200.webp",
+   "1600": "images/opt/story-nomad-1600.webp"
+  },
+  "height": 1067,
+  "width": 1600
+ },
+ "images/tadrart-rouge.jpg": {
+  "files": {
+   "480": "images/opt/tadrart-rouge-480.webp",
+   "960": "images/opt/tadrart-rouge-960.webp",
+   "1200": "images/opt/tadrart-rouge-1200.webp",
+   "1600": "images/opt/tadrart-rouge-1600.webp"
+  },
+  "height": 899,
+  "width": 1600
+ },
+ "images/tikoubaouine.jpg": {
+  "files": {
+   "480": "images/opt/tikoubaouine-480.webp",
+   "960": "images/opt/tikoubaouine-960.webp",
+   "1200": "images/opt/tikoubaouine-1200.webp",
+   "1600": "images/opt/tikoubaouine-1600.webp"
+  },
+  "height": 1600,
+  "width": 2400
+ },
+ "images/way-4x4.jpg": {
+  "files": {
+   "480": "images/opt/way-4x4-480.webp",
+   "960": "images/opt/way-4x4-960.webp",
+   "1200": "images/opt/way-4x4-1200.webp",
+   "1600": "images/opt/way-4x4-1600.webp"
+  },
+  "height": 1067,
+  "width": 1600
+ },
+ "images/way-camel.jpg": {
+  "files": {
+   "480": "images/opt/way-camel-480.webp",
+   "960": "images/opt/way-camel-960.webp",
+   "1200": "images/opt/way-camel-1200.webp",
+   "1600": "images/opt/way-camel-1600.webp"
+  },
+  "height": 1067,
+  "width": 1600
+ },
+ "images/way-trek.jpg": {
+  "files": {
+   "480": "images/opt/way-trek-480.webp",
+   "720": "images/opt/way-trek-720.webp"
+  },
+  "height": 960,
+  "width": 720
+ }
+}

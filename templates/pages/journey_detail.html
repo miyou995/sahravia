@@ -6,11 +6,12 @@
 {% block og_description %}{{ journey.summary }}{% endblock %}
 {% block og_image %}{% static journey.hero %}{% endblock %}
 {% block body_class %}has-bar{% endblock %}
+{% block head %}{% preload_photo journey.hero %}{% endblock %}
 {% block content %}
 {% blocktranslate asvar wa_msg with region=journey.region trimmed %}Hello SAHRAVIA, I would like information about the {{ region }} journey.{% endblocktranslate %}
 {% translate "Journey" as journey_word %}
 <div class="page-hero">
-  <img class="page-hero-bg" src="{% static journey.hero %}" alt="{{ journey.hero_alt }}" fetchpriority="high">
+  {% photo journey.hero journey.hero_alt "full" "page-hero-bg" True %}
   <div class="wrap">
     <div class="eyebrow">{{ journey_word }} {{ journey.num }} · {{ journey.region }}</div>
     <h1>{{ journey.title }}</h1>
@@ -29,7 +30,7 @@
       <div class="option-list">
         {% for w in journey.ways_list %}
         <article class="option reveal">
-          <figure><img src="{% static w.image %}" alt="{{ w.alt }}" loading="lazy" decoding="async"></figure>
+          <figure>{% photo w.image w.alt "thumb" %}</figure>
           <div><h3>{{ w.name }}</h3><p>{{ w.text }}</p><p class="effort">{{ w.effort }}</p></div>
         </article>
         {% endfor %}
@@ -39,7 +40,7 @@
       <div class="option-list">
         {% for s in journey.stays_list %}
         <article class="option reveal">
-          <figure><img src="{% static s.image %}" alt="{{ s.alt }}" loading="lazy" decoding="async"></figure>
+          <figure>{% photo s.image s.alt "thumb" %}</figure>
           <div><span class="tag">{{ s.tag }}</span><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div>
         </article>
         {% endfor %}
@@ -86,7 +87,7 @@
       <p>{% translate "Fly back through the capital and spend two days in the Casbah and by the sea before you go home." %}</p>
       <a class="btn" href="{% url 'website:enquire' %}?journey={{ journey.slug }}&amp;algiers=1">{% translate "Enquire with the Algiers extension" %} <span class="arr">→</span></a>
     </div>
-    <div class="alg-art reveal d1"><img src="{% static 'images/algiers-casbah.jpg' %}" alt="{% translate 'A street and fountain in the Casbah of Algiers' %}" loading="lazy" decoding="async"></div>
+    <div class="alg-art reveal d1">{% translate 'A street and fountain in the Casbah of Algiers' as casbah_alt %}{% photo 'images/algiers-casbah.jpg' casbah_alt 'half' %}</div>
   </div>
 </section>
 

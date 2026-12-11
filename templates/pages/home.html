@@ -1,10 +1,11 @@
 {% extends "base.html" %}
-{% load i18n static %}
+{% load i18n static site_tags %}
 {% block title %}{% translate "Find your Sahara" %}{% endblock %}
 {% block body_class %}home{% endblock %}
+{% block head %}{% preload_photo 'images/hero-dunes.jpg' %}{% endblock %}
 {% block content %}
 <div class="hero">
-  <img class="hero-bg" src="{% static 'images/hero-dunes.jpg' %}" alt="{% translate 'Sand dunes at Moul N’Aga, Tadrart Rouge' %}" fetchpriority="high">
+  {% translate 'Sand dunes at Moul N’Aga, Tadrart Rouge' as hero_alt %}{% photo 'images/hero-dunes.jpg' hero_alt 'full' 'hero-bg' True %}
   <div class="wrap">
     <div>
       <div class="eyebrow">Djanet · Tassili n’Ajjer · {% translate "Algeria" %}</div>
@@ -63,7 +64,7 @@
     <div class="ways">
       {% for w in ways %}
       <div class="way reveal{% if forloop.counter0 %} d{{ forloop.counter0 }}{% endif %}">
-        <figure class="way-img"><img src="{% static w.image %}" alt="{{ w.alt }}" loading="lazy" decoding="async"></figure>
+        <figure class="way-img">{% photo w.image w.alt "card" %}</figure>
         <span class="n">{{ w.numeral }}</span><h3>{{ w.name }}</h3>
         <p>{{ w.text }}</p>
       </div>
@@ -81,7 +82,7 @@
       <a class="btn" href="{% url 'website:algiers' %}">{% translate "Discover Algiers" %} <span class="arr">→</span></a>
     </div>
     <div class="alg-art reveal d1">
-      <img src="{% static 'images/algiers-casbah.jpg' %}" alt="{% translate 'A street and fountain in the Casbah of Algiers' %}" loading="lazy" decoding="async">
+      {% translate 'A street and fountain in the Casbah of Algiers' as casbah_alt %}{% photo 'images/algiers-casbah.jpg' casbah_alt 'half' %}
     </div>
   </div>
 </section>

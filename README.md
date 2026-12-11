@@ -89,3 +89,19 @@ Dropped spam still sees the "thank you" page, so bots learn nothing. Emails go o
 ## Photos
 
 Photos come from Wikimedia Commons under the licences listed on `/legal/`. To use your own, replace the files in `static/images/` and keep the same names.
+
+Pages never serve the original JPGs. They serve WebP copies at 480, 960, 1200 and 1600 px from `static/images/opt/`, and each browser picks the smallest one that is sharp on its screen. After adding or replacing a photo, regenerate them on your own machine and commit the result:
+
+```bash
+.venv/bin/pip install -r requirements-dev.txt   # Pillow, only needed here, not on the server
+.venv/bin/python tools/optimize_images.py
+```
+
+The same script makes the small logo files, the favicon and the Apple touch icon. In templates, show a photo with `{% photo "images/name.jpg" alt "card" %}`. The third argument says how wide the photo is on screen; see `SIZES` in `website/templatetags/site_tags.py`.
+
+## Speed
+
+- Photos: responsive WebP, lazy-loaded below the fold. Each page's hero photo is preloaded.
+- Fonts: served from `static/fonts/` with no request to Google. The two main files are preloaded.
+- Compression: WhiteNoise serves CSS and JS pre-compressed with Brotli or gzip. `GZipMiddleware` compresses the HTML.
+- Caching: static files have hashed names and a one-year `immutable` cache header, so returning visitors download them once.
