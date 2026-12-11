@@ -1,0 +1,26 @@
+{% load i18n static %}{% get_current_language as LANG %}
+<header id="top-bar">
+  <div class="wrap">
+    <a class="brand" href="{% url 'website:home' %}" aria-label="{% translate 'SAHRAVIA home' %}">
+      <img src="{% static 'images/logo-icon.png' %}" alt="" class="logo-icon" width="585" height="339"><img src="{% static 'images/logo-text.png' %}" alt="SAHRAVIA" class="logo-text" width="650" height="112">
+    </a>
+    <nav id="nav" aria-label="{% translate 'Main' %}">
+      {% url 'website:journeys' as journeys_url %}{% url 'website:ways_and_stays' as ways_url %}{% url 'website:algiers' as algiers_url %}{% url 'website:our_story' as story_url %}{% url 'website:travel_guide' as guide_url %}
+      <div class="nav-group">
+        <a href="{{ journeys_url }}" {% if request.path == journeys_url %}aria-current="page"{% endif %}>{% translate "Journeys" %}</a>
+        <div class="nav-sub">
+          {% for j in nav_journeys %}<a href="{% url 'website:journey' j.slug %}">{{ j.region }}</a>{% endfor %}
+        </div>
+      </div>
+      <a href="{{ ways_url }}" {% if request.path == ways_url %}aria-current="page"{% endif %}>{% translate "Ways and stays" %}</a>
+      <a href="{{ algiers_url }}" {% if request.path == algiers_url %}aria-current="page"{% endif %}>{% translate "Algiers" %}</a>
+      <a href="{{ guide_url }}" {% if request.path == guide_url %}aria-current="page"{% endif %}>{% translate "Travel guide" %}</a>
+      <a href="{{ story_url }}" {% if request.path == story_url %}aria-current="page"{% endif %}>{% translate "Our story" %}</a>
+      <div class="langs" aria-label="{% translate 'Language' %}">
+        {% for lang in language_links %}<a href="{{ lang.url }}" hreflang="{{ lang.code }}" lang="{{ lang.code }}" {% if lang.code == LANG %}aria-current="true"{% endif %}>{{ lang.code|upper }}</a>{% endfor %}
+      </div>
+    </nav>
+    <a class="cta" href="{% url 'website:enquire' %}">{% translate "Enquire" %}</a>
+    <button class="burger" id="burger" type="button" aria-label="{% translate 'Open menu' %}" aria-controls="nav" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>

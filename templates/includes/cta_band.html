@@ -1,0 +1,14 @@
+{% load i18n site_tags %}{% translate "Hello SAHRAVIA, I would like information about a Sahara journey." as wa_msg %}
+<section class="cta-band">
+  <div class="wrap reveal">
+    <div>
+      <div class="eyebrow">{% translate "Plan your trip" %}</div>
+      <h2>{% translate "Tell us about the trip you want." %}</h2>
+      <p>{% translate "Send us your route, dates and group size. We reply and connect you with a licensed local operator." %}</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn" href="{% url 'website:enquire' %}{% if journey_slug %}?journey={{ journey_slug }}{% endif %}">{% translate "Send an enquiry" %} <span class="arr">→</span></a>
+      <a class="btn outline" href="{% whatsapp_url wa_msg %}" target="_blank" rel="noopener">{% include "includes/icon.html" with name="whatsapp" %} WhatsApp</a>
+    </div>
+  </div>
+</section>

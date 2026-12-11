@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Enquiry sent" %}{% endblock %}
+{% block body_class %}solid-page{% endblock %}
+{% block head %}<meta name="robots" content="noindex">{% endblock %}
+{% block content %}
+<section class="alt sent">
+  <div class="wrap narrow">
+    <div class="sent-mark">{% include "includes/icon.html" with name="check" size=36 %}</div>
+    <h1 class="h2">{% translate "Thank you." %}</h1>
+    <p class="lead">{% translate "We have your enquiry and will reply by email. Check your spam folder if you do not see our answer." %}</p>
+    <div class="cta-actions center">
+      <a class="btn" href="{% url 'website:journeys' %}">{% translate "Back to the journeys" %} <span class="arr">→</span></a>
+      <a class="btn outline" href="{% url 'website:travel_guide' %}">{% translate "Read the travel guide" %}</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

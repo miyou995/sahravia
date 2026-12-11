@@ -1,0 +1,8 @@
+<div class="pack reveal">
+  {% for item in included %}<div>
+    <span class="ic">{% include "includes/icon.html" with name=item.icon size=34 %}</span>
+    <h3>{{ item.title }}</h3>
+    <p>{{ item.text }}</p>
+  </div>{% endfor %}
+</div>
+<p class="note">{{ excluded }}</p>

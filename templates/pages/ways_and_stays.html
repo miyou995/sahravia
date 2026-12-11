@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% load i18n static %}
+{% block title %}{% translate "Ways and stays" %}{% endblock %}
+{% block description %}{% translate "Travel by 4×4, with a camel caravan or on foot, and sleep in a wild bivouac or a desert base camp." %}{% endblock %}
+{% block content %}
+{% translate "Ways and stays" as eyebrow %}{% translate "How you move," as t %}{% translate "where you sleep." as t_em %}{% translate "There are three ways to cross the desert and two ways to spend the night. Each journey page shows which ones fit that route." as lead %}
+{% include "includes/page_hero.html" with image="images/way-camel.jpg" alt="" eyebrow=eyebrow title=t title_em=t_em lead=lead short=True %}
+
+<section class="dark">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">{% translate "Part one" %}</div><h2>{% translate "Three ways to explore." %}</h2></div></div>
+    <div class="rows">
+      {% for w in ways %}
+      <article class="row reveal{% if forloop.counter|divisibleby:2 %} flip{% endif %}">
+        <figure class="row-img"><img src="{% static w.image %}" alt="{{ w.alt }}" loading="lazy" decoding="async"></figure>
+        <div class="row-text">
+          <span class="n">{{ w.numeral }}</span>
+          <h3>{{ w.name }}</h3>
+          <p>{{ w.text }}</p>
+          <p class="effort">{{ w.effort }}</p>
+          <p class="on-routes">{% translate "On these journeys:" %} {% for j in w.journeys %}<a href="{% url 'website:journey' j.slug %}">{{ j.region }}</a>{% if not forloop.last %}, {% endif %}{% endfor %}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">{% translate "Part two" %}</div><h2>{% translate "Two ways to sleep in the desert." %}</h2></div></div>
+    <div class="split">
+      {% for s in stays %}
+      <article class="stay reveal{% if forloop.counter0 %} d1{% endif %}">
+        <figure class="stay-img"><img src="{% static s.image %}" alt="{{ s.alt }}" loading="lazy" decoding="async"></figure>
+        <div><span class="tag">{{ s.tag }}</span><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="combine reveal">{% translate "You can combine both when the operator has space." %}</p>
+  </div>
+</section>
+
+{% include "includes/cta_band.html" %}
+{% endblock %}

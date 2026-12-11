@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% load i18n static %}
+{% block title %}{% translate "Enquire" %}{% endblock %}
+{% block description %}{% translate "Tell us your route, dates and group size. We reply and connect you with a licensed local operator." %}{% endblock %}
+{% block body_class %}solid-page{% endblock %}
+{% block floating %}{% endblock %}
+{% block head %}{% if turnstile %}<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>{% endif %}{% endblock %}
+{% block content %}
+<section class="alt enquire-sec">
+  <div class="wrap contact">
+    <div>
+      <div class="eyebrow">{% translate "Plan your trip" %}</div>
+      <h1 class="h2">{% translate "Tell us about the trip you want." %}</h1>
+      <p class="lead">{% translate "Send this form and we reply by email. A licensed local operator then confirms the programme, the price and the dates." %}</p>
+      <ol class="steps compact">
+        <li><span class="step-n">1</span>{% translate "You send the form" %}</li>
+        <li><span class="step-n">2</span>{% translate "We reply and shape the trip with you" %}</li>
+        <li><span class="step-n">3</span>{% translate "A licensed partner confirms and books" %}</li>
+      </ol>
+      <p class="or">{% translate "Prefer to talk?" %}</p>
+      {% include "includes/contact_details.html" %}
+    </div>
+
+    <form method="post" action="{% url 'website:enquire' %}" class="enquiry" novalidate>
+      {% csrf_token %}
+      {% if form.non_field_errors %}<div class="form-error full" role="alert">{{ form.non_field_errors|join:" " }}</div>{% endif %}
+      {% if form.errors and not form.non_field_errors %}<div class="form-error full" role="alert">{% translate "Please check the highlighted fields." %}</div>{% endif %}
+
+      <fieldset class="full">
+        <legend>{% translate "Your journey" %}</legend>
+        <div class="fields">
+          {% include "includes/field.html" with field=form.journey full=True %}
+          {% include "includes/field.html" with field=form.way %}
+          {% include "includes/field.html" with field=form.stay %}
+          {% include "includes/field.html" with field=form.duration full=True %}
+          {% include "includes/field.html" with field=form.month %}
+          {% include "includes/field.html" with field=form.travellers %}
+          <label class="check full">{{ form.algiers }}<span>{{ form.algiers.label }}<small>{{ form.algiers.help_text }}</small></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="full">
+        <legend>{% translate "About you" %}</legend>
+        <div class="fields">
+          {% include "includes/field.html" with field=form.name %}
+          {% include "includes/field.html" with field=form.email %}
+          {% include "includes/field.html" with field=form.phone full=True %}
+          {% include "includes/field.html" with field=form.notes full=True %}
+        </div>
+      </fieldset>
+
+      <div class="hp" aria-hidden="true"><label>Website {{ form.website }}</label></div>
+      {{ form.ts }}
+
+      <label class="check consent full{% if form.consent.errors %} invalid{% endif %}">{{ form.consent }}<span>{{ form.consent.label }} <a href="{% url 'website:legal' %}#privacy">{% translate "Privacy notice" %}</a></span></label>
+      {% if turnstile %}<div class="cf-turnstile full" data-sitekey="{{ turnstile_site_key }}" data-theme="light"></div>{% endif %}
+      <div class="actions full">
+        <button type="submit">{% translate "Send my enquiry" %} <span class="arr">→</span></button>
+      </div>
+    </form>
+  </div>
+</section>
+{{ rules|json_script:"journey-rules" }}
+{% endblock %}

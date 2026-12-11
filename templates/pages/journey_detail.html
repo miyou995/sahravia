@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% load i18n static site_tags %}
+{% block title %}{{ journey.region }}: {{ journey.title }}{% endblock %}
+{% block description %}{{ journey.summary }}{% endblock %}
+{% block og_title %}{{ journey.region }}: {{ journey.title }} | SAHRAVIA{% endblock %}
+{% block og_description %}{{ journey.summary }}{% endblock %}
+{% block og_image %}{% static journey.hero %}{% endblock %}
+{% block body_class %}has-bar{% endblock %}
+{% block content %}
+{% blocktranslate asvar wa_msg with region=journey.region trimmed %}Hello SAHRAVIA, I would like information about the {{ region }} journey.{% endblocktranslate %}
+{% translate "Journey" as journey_word %}
+<div class="page-hero">
+  <img class="page-hero-bg" src="{% static journey.hero %}" alt="{{ journey.hero_alt }}" fetchpriority="high">
+  <div class="wrap">
+    <div class="eyebrow">{{ journey_word }} {{ journey.num }} · {{ journey.region }}</div>
+    <h1>{{ journey.title }}</h1>
+    <p class="page-lead">{{ journey.summary }}</p>
+  </div>
+</div>
+
+<section class="tight-top">
+  <div class="wrap trip">
+    <div class="trip-main">
+      <div class="trip-story reveal">
+        {% for para in journey.body %}<p>{{ para }}</p>{% endfor %}
+      </div>
+
+      <h2 class="sub-h reveal">{% translate "How you travel" %}</h2>
+      <div class="option-list">
+        {% for w in journey.ways_list %}
+        <article class="option reveal">
+          <figure><img src="{% static w.image %}" alt="{{ w.alt }}" loading="lazy" decoding="async"></figure>
+          <div><h3>{{ w.name }}</h3><p>{{ w.text }}</p><p class="effort">{{ w.effort }}</p></div>
+        </article>
+        {% endfor %}
+      </div>
+
+      <h2 class="sub-h reveal">{% translate "Where you sleep" %}</h2>
+      <div class="option-list">
+        {% for s in journey.stays_list %}
+        <article class="option reveal">
+          <figure><img src="{% static s.image %}" alt="{{ s.alt }}" loading="lazy" decoding="async"></figure>
+          <div><span class="tag">{{ s.tag }}</span><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div>
+        </article>
+        {% endfor %}
+      </div>
+      {% if journey.stays_list|length > 1 %}<p class="combine reveal">{% translate "You can combine both when the operator has space." %}</p>{% endif %}
+    </div>
+
+    <aside class="facts reveal" aria-label="{% translate 'At a glance' %}">
+      <h2 class="facts-h">{% translate "At a glance" %}</h2>
+      <dl>
+        <div><dt>{% include "includes/icon.html" with name="sun" %}{% translate "Duration" %}</dt><dd>{{ journey.duration }}</dd></div>
+        <div><dt>{% include "includes/icon.html" with name="route" %}{% translate "How you travel" %}</dt><dd>{% for w in journey.ways_list %}{{ w.name }}{% if not forloop.last %}, {% endif %}{% endfor %}</dd></div>
+        <div><dt>{% include "includes/icon.html" with name="moon" %}{% translate "Where you sleep" %}</dt><dd>{% for s in journey.stays_list %}{{ s.name }}{% if not forloop.last %}, {% endif %}{% endfor %}</dd></div>
+        <div><dt>{% include "includes/icon.html" with name="calendar" %}{% translate "Season" %}</dt><dd>{{ season }}</dd></div>
+        <div><dt>{% include "includes/icon.html" with name="pin" %}{% translate "Start and end" %}</dt><dd>Djanet</dd></div>
+        <div><dt>{% include "includes/icon.html" with name="tag" %}{% translate "Price" %}</dt><dd>{% translate "On request" %}</dd></div>
+      </dl>
+      <a class="btn block" href="{% url 'website:enquire' %}?journey={{ journey.slug }}">{% translate "Enquire about this journey" %} <span class="arr">→</span></a>
+      <a class="btn outline block" href="{% whatsapp_url wa_msg %}" target="_blank" rel="noopener">{% include "includes/icon.html" with name="whatsapp" %} WhatsApp</a>
+      <p class="facts-note">{% translate "This is a proposed itinerary. The local operator confirms the final programme." %}</p>
+    </aside>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">{% translate "All-inclusive package" %}</div><h2>{% translate "What’s included." %}</h2></div></div>
+    {% include "includes/included.html" %}
+  </div>
+</section>
+
+<section>
+  <div class="wrap guide">
+    <div class="head reveal"><div><div class="eyebrow">{% translate "Before you go" %}</div><h2>{% translate "Good to know." %}</h2><p class="lede-sm"><a class="link" href="{% url 'website:travel_guide' %}">{% translate "Read the full travel guide" %} →</a></p></div></div>
+    <div class="reveal d1">{% include "includes/faq.html" with items=faq open_first=True %}</div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap algiers">
+    <div class="reveal">
+      <div class="eyebrow">{% translate "Optional two-day extension" %}</div>
+      <h2>{% translate "Add Algiers." %}</h2>
+      <p>{% translate "Fly back through the capital and spend two days in the Casbah and by the sea before you go home." %}</p>
+      <a class="btn" href="{% url 'website:enquire' %}?journey={{ journey.slug }}&amp;algiers=1">{% translate "Enquire with the Algiers extension" %} <span class="arr">→</span></a>
+    </div>
+    <div class="alg-art reveal d1"><img src="{% static 'images/algiers-casbah.jpg' %}" alt="{% translate 'A street and fountain in the Casbah of Algiers' %}" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">{% translate "Other journeys" %}</div><h2>{% translate "See the other journeys." %}</h2></div></div>
+    <div class="grid two">
+      {% for j in others %}{% include "includes/journey_card.html" with j=j delay=forloop.counter0 %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block floating %}
+<div class="sticky-bar">
+  <span class="sb-name">{{ journey.region }}</span>
+  <a class="btn" href="{% url 'website:enquire' %}?journey={{ journey.slug }}">{% translate "Enquire" %} <span class="arr">→</span></a>
+  <a class="sb-wa" href="{% whatsapp_url wa_msg %}" target="_blank" rel="noopener" aria-label="{% translate 'Message us on WhatsApp' %}">{% include "includes/icon.html" with name="whatsapp" size=22 %}</a>
+</div>
+{% endblock %}

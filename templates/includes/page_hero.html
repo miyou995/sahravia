@@ -1,0 +1,9 @@
+{% load static %}
+<div class="page-hero{% if short %} short{% endif %}">
+  <img class="page-hero-bg" src="{% static image %}" alt="{{ alt }}" fetchpriority="high">
+  <div class="wrap">
+    {% if eyebrow %}<div class="eyebrow">{{ eyebrow }}</div>{% endif %}
+    <h1>{{ title }}{% if title_em %} <em>{{ title_em }}</em>{% endif %}</h1>
+    {% if lead %}<p class="page-lead">{{ lead }}</p>{% endif %}
+  </div>
+</div>

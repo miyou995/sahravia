@@ -1,0 +1,888 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 18:04+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % "
+"1000000 == 0 ? 1 : 2;\n"
+msgid "English"
+msgstr ""
+
+msgid "French"
+msgstr "Français"
+
+msgid "Spanish"
+msgstr "Espagnol"
+
+msgid "Algerian Sahara Experiences"
+msgstr "Voyages dans le Sahara algérien"
+
+msgid ""
+"Journeys in Djanet, Tadrart Rouge, Tikoubaouine and Sefar: 4×4, camel treks, "
+"deep treks and nights in the desert, with licensed local partners."
+msgstr "Voyages à Djanet, dans la Tadrart Rouge, à Tikoubaouine et à Sefar : 4×4, méharées, grands treks et nuits dans le désert, avec des partenaires locaux agréés."
+
+msgid "Journeys in the Algerian Sahara with licensed local partners."
+msgstr "Voyages dans le Sahara algérien avec des partenaires locaux agréés."
+
+msgid "Skip to content"
+msgstr "Aller au contenu"
+
+msgid "Spain"
+msgstr "Espagne"
+
+msgid "Message us on WhatsApp"
+msgstr "Écrivez-nous sur WhatsApp"
+
+msgid "Hello SAHRAVIA, I would like information about a Sahara journey."
+msgstr "Bonjour SAHRAVIA, je souhaite des informations sur un voyage dans le Sahara."
+
+msgid "Plan your trip"
+msgstr "Préparez votre voyage"
+
+msgid "Tell us about the trip you want."
+msgstr "Parlez-nous du voyage que vous voulez."
+
+msgid ""
+"Send us your route, dates and group size. We reply and connect you with a "
+"licensed local operator."
+msgstr "Envoyez-nous votre itinéraire, vos dates et la taille du groupe. Nous vous répondons et vous mettons en relation avec un opérateur local agréé."
+
+msgid "Send an enquiry"
+msgstr "Envoyer une demande"
+
+msgid "optional"
+msgstr "facultatif"
+
+msgid "SAHRAVIA, Algerian desert experiences"
+msgstr "SAHRAVIA, voyages dans le désert algérien"
+
+msgid "Rooted in the Sahara. Open to the world."
+msgstr "Enracinés dans le Sahara. Ouverts sur le monde."
+
+msgid "Journeys"
+msgstr "Voyages"
+
+msgid "Algiers extension"
+msgstr "Extension à Alger"
+
+msgid "Ways and stays"
+msgstr "Voyager et dormir"
+
+msgid "Travel guide"
+msgstr "Guide pratique"
+
+msgid "Our story"
+msgstr "Notre histoire"
+
+msgid "Enquire"
+msgstr "Nous écrire"
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Licensed local travel partners handle all bookings and payments."
+msgstr "Des partenaires de voyage locaux agréés gèrent toutes les réservations et tous les paiements."
+
+msgid "Legal notice, privacy and photo credits"
+msgstr "Mentions légales, confidentialité et crédits photo"
+
+msgid "SAHRAVIA home"
+msgstr "Accueil SAHRAVIA"
+
+msgid "Main"
+msgstr "Principal"
+
+msgid "Algiers"
+msgstr "Alger"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Open menu"
+msgstr "Ouvrir le menu"
+
+msgid "See this journey"
+msgstr "Voir ce voyage"
+
+msgid ""
+"Add two days in Algiers to your Sahara journey: the Casbah, the white city "
+"and Algerian food."
+msgstr "Ajoutez deux jours à Alger à votre voyage dans le Sahara : la Casbah, la ville blanche et la cuisine algérienne."
+
+msgid "Optional two-day extension"
+msgstr "Extension facultative de deux jours"
+
+msgid "From the Sahara to the"
+msgstr "Du Sahara à la"
+
+msgid "Mediterranean."
+msgstr "Méditerranée."
+
+msgid "The desert and the sea are two different worlds in one country."
+msgstr "Le désert et la mer sont deux mondes différents dans un même pays."
+
+msgid ""
+"Every journey includes a flight through Algiers. Stay two more days and see "
+"the capital on the Mediterranean coast before you fly home."
+msgstr "Chaque voyage comprend un vol via Alger. Restez deux jours de plus et découvrez la capitale, sur la côte méditerranéenne, avant de rentrer."
+
+msgid ""
+"Walk the streets of the Casbah, a UNESCO World Heritage site, look out over "
+"the bay from the white city and taste Algerian cooking."
+msgstr "Parcourez les ruelles de la Casbah, inscrite au patrimoine mondial de l’UNESCO, contemplez la baie depuis la ville blanche et goûtez à la cuisine algérienne."
+
+msgid "Add Algiers to my enquiry"
+msgstr "Ajouter Alger à ma demande"
+
+msgid "Two days, after your desert journey"
+msgstr "Deux jours, après votre voyage dans le désert"
+
+msgid "The historic Casbah"
+msgstr "La Casbah historique"
+
+msgid "Mediterranean architecture and the seafront"
+msgstr "L’architecture méditerranéenne et le front de mer"
+
+msgid "Algerian food"
+msgstr "La cuisine algérienne"
+
+msgid ""
+"Price on request. The desert package does not include it unless the "
+"operator’s quote says so."
+msgstr "Prix sur demande. Le forfait désert ne l’inclut pas, sauf mention dans le devis de l’opérateur."
+
+msgid ""
+"Tell us your route, dates and group size. We reply and connect you with a "
+"licensed local operator."
+msgstr "Indiquez-nous votre itinéraire, vos dates et la taille du groupe. Nous vous répondons et vous mettons en relation avec un opérateur local agréé."
+
+msgid ""
+"Send this form and we reply by email. A licensed local operator then "
+"confirms the programme, the price and the dates."
+msgstr "Envoyez ce formulaire et nous vous répondons par e-mail. Un opérateur local agréé confirme ensuite le programme, le prix et les dates."
+
+msgid "You send the form"
+msgstr "Vous envoyez le formulaire"
+
+msgid "We reply and shape the trip with you"
+msgstr "Nous répondons et construisons le voyage avec vous"
+
+msgid "A licensed partner confirms and books"
+msgstr "Un partenaire agréé confirme et réserve"
+
+msgid "Prefer to talk?"
+msgstr "Vous préférez parler ?"
+
+msgid "Please check the highlighted fields."
+msgstr "Veuillez vérifier les champs signalés."
+
+msgid "Your journey"
+msgstr "Votre voyage"
+
+msgid "About you"
+msgstr "Vos coordonnées"
+
+msgid "Privacy notice"
+msgstr "Politique de confidentialité"
+
+msgid "Send my enquiry"
+msgstr "Envoyer ma demande"
+
+msgid "Enquiry sent"
+msgstr "Demande envoyée"
+
+msgid "Thank you."
+msgstr "Merci."
+
+msgid ""
+"We have your enquiry and will reply by email. Check your spam folder if you "
+"do not see our answer."
+msgstr "Nous avons bien reçu votre demande et vous répondrons par e-mail. Vérifiez vos courriers indésirables si vous ne voyez pas notre réponse."
+
+msgid "Back to the journeys"
+msgstr "Retour aux voyages"
+
+msgid "Read the travel guide"
+msgstr "Lire le guide pratique"
+
+msgid "Find your Sahara"
+msgstr "Trouvez votre Sahara"
+
+msgid "Sand dunes at Moul N’Aga, Tadrart Rouge"
+msgstr "Dunes de Moul N’Aga, Tadrart Rouge"
+
+msgid "Algeria"
+msgstr "Algérie"
+
+msgid "Find your"
+msgstr "Trouvez votre"
+
+msgid "Sahara."
+msgstr "Sahara."
+
+msgid ""
+"Walk old caravan trails, climb red dunes and sleep under the stars in the "
+"far south of Algeria."
+msgstr "Marchez sur d’anciennes pistes caravanières, gravissez des dunes rouges et dormez sous les étoiles dans le grand sud algérien."
+
+msgid "See the journeys"
+msgstr "Voir les voyages"
+
+msgid "Wild bivouacs, 4×4, camel treks, deep desert hiking"
+msgstr "Bivouacs sauvages, 4×4, méharées, randonnée en plein désert"
+
+msgid "WILD BIVOUACS"
+msgstr "BIVOUACS SAUVAGES"
+
+msgid "CAMEL TREKS"
+msgstr "MÉHARÉES"
+
+msgid "DEEP DESERT HIKING"
+msgstr "RANDONNÉE EN PLEIN DÉSERT"
+
+msgid "Beyond ordinary travel"
+msgstr "Au-delà du voyage ordinaire"
+
+msgid ""
+"SAHRAVIA takes you to the red dunes of Tadrart Rouge, the hidden valleys of "
+"Tikoubaouine and the painted rocks of Sefar. These places have <em>few roads "
+"and few visitors.</em>"
+msgstr "SAHRAVIA vous emmène vers les dunes rouges de la Tadrart Rouge, les vallées cachées de Tikoubaouine et les roches peintes de Sefar. Ces lieux ont <em>peu de routes et peu de visiteurs.</em>"
+
+msgid ""
+"Cross remote country by 4×4, walk old trails, travel with a camel caravan, "
+"share meals around the fire and sleep under the stars."
+msgstr "Traversez des terres isolées en 4×4, marchez sur d’anciennes pistes, voyagez avec une caravane de dromadaires, partagez les repas autour du feu et dormez sous les étoiles."
+
+msgid ""
+"Choose a wild bivouac or the comfort of a fixed desert camp. Either way, you "
+"spend 6 or 10 nights in the desert."
+msgstr "Choisissez un bivouac sauvage ou le confort d’un camp fixe. Dans les deux cas, vous passez 6 ou 10 nuits dans le désert."
+
+msgid ""
+"We work only with licensed local travel partners, who know the land and "
+"respect the people who live on it."
+msgstr "Nous travaillons uniquement avec des partenaires locaux agréés, qui connaissent la région et respectent ceux qui y vivent."
+
+msgid "Three journeys"
+msgstr "Trois voyages"
+
+msgid "Choose your journey."
+msgstr "Choisissez votre voyage."
+
+msgid "Compare the journeys"
+msgstr "Comparer les voyages"
+
+msgid ""
+"These are proposed itineraries. The local operator confirms the final "
+"programme."
+msgstr "Ces itinéraires sont des propositions. L’opérateur local confirme le programme définitif."
+
+msgid "Your journey, your pace"
+msgstr "Votre voyage, votre rythme"
+
+msgid "Three ways to explore."
+msgstr "Trois façons d’explorer."
+
+msgid ""
+"End your trip with two days in Algiers: the Casbah, the white city by the "
+"sea and Algerian food."
+msgstr "Terminez votre voyage par deux jours à Alger : la Casbah, la ville blanche au bord de la mer et la cuisine algérienne."
+
+msgid "Discover Algiers"
+msgstr "Découvrir Alger"
+
+msgid "A street and fountain in the Casbah of Algiers"
+msgstr "Une ruelle et une fontaine dans la Casbah d’Alger"
+
+msgid "Licensed partners"
+msgstr "Partenaires agréés"
+
+msgid "Local Algerian operators handle bookings and payments."
+msgstr "Des opérateurs algériens locaux gèrent les réservations et les paiements."
+
+msgid "Season"
+msgstr "Saison"
+
+msgid "Mid-September to mid-April"
+msgstr "De mi-septembre à mi-avril"
+
+msgid "Visa on arrival"
+msgstr "Visa à l’arrivée"
+
+msgid "Simplified procedure for eligible travellers."
+msgstr "Procédure simplifiée pour les voyageurs éligibles."
+
+msgid "Based in Valencia"
+msgstr "Basés à Valence"
+
+msgid "Talk to us in English, French or Spanish."
+msgstr "Parlez-nous en anglais, en français ou en espagnol."
+
+msgid ""
+"Some places you visit. Others become part of you. <em>Djanet is one of them."
+"</em>"
+msgstr "Il y a des lieux que l’on visite. D’autres deviennent une part de nous. <em>Djanet en fait partie.</em>"
+
+msgid "Read our story"
+msgstr "Lire notre histoire"
+
+#, python-format
+msgid "Hello SAHRAVIA, I would like information about the %(region)s journey."
+msgstr "Bonjour SAHRAVIA, je souhaite des informations sur le voyage %(region)s."
+
+msgid "Journey"
+msgstr "Voyage"
+
+msgid "How you travel"
+msgstr "Comment vous voyagez"
+
+msgid "Where you sleep"
+msgstr "Où vous dormez"
+
+msgid "You can combine both when the operator has space."
+msgstr "Vous pouvez combiner les deux selon les disponibilités de l’opérateur."
+
+msgid "At a glance"
+msgstr "En bref"
+
+msgid "Duration"
+msgstr "Durée"
+
+msgid "Start and end"
+msgstr "Départ et arrivée"
+
+msgid "Price"
+msgstr "Prix"
+
+msgid "On request"
+msgstr "Sur demande"
+
+msgid "Enquire about this journey"
+msgstr "Demander ce voyage"
+
+msgid ""
+"This is a proposed itinerary. The local operator confirms the final "
+"programme."
+msgstr "Cet itinéraire est une proposition. L’opérateur local confirme le programme définitif."
+
+msgid "All-inclusive package"
+msgstr "Forfait tout compris"
+
+msgid "What’s included."
+msgstr "Ce qui est compris."
+
+msgid "Before you go"
+msgstr "Avant de partir"
+
+msgid "Good to know."
+msgstr "Bon à savoir."
+
+msgid "Read the full travel guide"
+msgstr "Lire tout le guide pratique"
+
+msgid "Add Algiers."
+msgstr "Ajoutez Alger."
+
+msgid ""
+"Fly back through the capital and spend two days in the Casbah and by the sea "
+"before you go home."
+msgstr "Repassez par la capitale et passez deux jours dans la Casbah et au bord de la mer avant de rentrer."
+
+msgid "Enquire with the Algiers extension"
+msgstr "Demander avec l’extension à Alger"
+
+msgid "Other journeys"
+msgstr "Autres voyages"
+
+msgid "See the other journeys."
+msgstr "Voir les autres voyages."
+
+msgid ""
+"Compare the three SAHRAVIA journeys: Tadrart Rouge, Tikoubaouine and Sefar."
+msgstr "Comparez les trois voyages SAHRAVIA : Tadrart Rouge, Tikoubaouine et Sefar."
+
+msgid "Three journeys,"
+msgstr "Trois voyages,"
+
+msgid "all from Djanet."
+msgstr "tous au départ de Djanet."
+
+msgid ""
+"Each route starts and ends in Djanet. Pick the one that fits your pace, or "
+"ask us to help you choose."
+msgstr "Chaque itinéraire part de Djanet et y revient. Choisissez celui qui correspond à votre rythme, ou demandez-nous conseil."
+
+msgid "Side by side"
+msgstr "Côte à côte"
+
+msgid "Which journey is yours?"
+msgstr "Quel voyage est fait pour vous ?"
+
+msgid "Effort"
+msgstr "Effort"
+
+msgid "Legal notice and privacy"
+msgstr "Mentions légales et confidentialité"
+
+msgid "Who we are"
+msgstr "Qui sommes-nous"
+
+msgid "Phone:"
+msgstr "Téléphone :"
+
+msgid ""
+"SAHRAVIA presents journeys and puts travellers in touch with licensed "
+"Algerian travel operators. Those operators sign the travel contracts and "
+"take bookings and payments."
+msgstr "SAHRAVIA présente des voyages et met les voyageurs en relation avec des opérateurs de voyage algériens agréés. Ces opérateurs signent les contrats de voyage et gèrent les réservations et les paiements."
+
+msgid ""
+"When you send the enquiry form, we receive your name, email, phone number if "
+"given, and the trip details you chose. We use them only to answer your "
+"enquiry and to prepare your trip with a local operator. The operator "
+"receives them only if you ask us to go ahead."
+msgstr "Lorsque vous envoyez le formulaire, nous recevons votre nom, votre e-mail, votre téléphone si vous l’indiquez, et les détails du voyage choisis. Nous les utilisons uniquement pour répondre à votre demande et préparer votre voyage avec un opérateur local. L’opérateur ne les reçoit que si vous nous demandez de poursuivre."
+
+msgid ""
+"This website does not store the form in a database. The enquiry arrives as "
+"an email in our mailbox. We keep it while we are in contact with you and "
+"delete it when it is no longer needed."
+msgstr "Ce site n’enregistre pas le formulaire dans une base de données. La demande arrive sous forme d’e-mail dans notre boîte. Nous la conservons pendant nos échanges et la supprimons lorsqu’elle n’est plus nécessaire."
+
+msgid ""
+"The legal basis is your consent and the steps you ask us to take before a "
+"contract. You can ask to see, correct or delete your data at any time by "
+"writing to us. You can also complain to the Spanish data protection "
+"authority, the AEPD, at aepd.es."
+msgstr "La base légale est votre consentement et les démarches précontractuelles que vous nous demandez. Vous pouvez à tout moment demander l’accès, la rectification ou la suppression de vos données en nous écrivant. Vous pouvez aussi saisir l’autorité espagnole de protection des données, l’AEPD, sur aepd.es."
+
+msgid ""
+"The site uses no advertising or tracking cookies. A technical cookie "
+"protects the form against forgery. Fonts load from Google Fonts."
+msgstr "Le site n’utilise aucun cookie publicitaire ni de suivi. Un cookie technique protège le formulaire contre la falsification. Les polices sont chargées depuis Google Fonts."
+
+msgid "Photo credits"
+msgstr "Crédits photo"
+
+msgid ""
+"Photos from Wikimedia Commons, used under the licences shown. Some images "
+"were resized and cropped."
+msgstr "Photos issues de Wikimedia Commons, utilisées sous les licences indiquées. Certaines images ont été redimensionnées et recadrées."
+
+msgid ""
+"SAHRAVIA began with a love for Djanet, an oasis town in the Algerian Sahara."
+msgstr "SAHRAVIA est née d’un amour pour Djanet, une ville oasis du Sahara algérien."
+
+msgid "How SAHRAVIA began:"
+msgstr "Comment SAHRAVIA est née :"
+
+msgid "a love for Djanet."
+msgstr "un amour pour Djanet."
+
+msgid "A Tuareg traveller resting on a Saharan dune"
+msgstr "Un voyageur touareg au repos sur une dune saharienne"
+
+msgid ""
+"SAHRAVIA began with a deep love for Djanet, a small oasis town in the south-"
+"east of the Algerian Sahara."
+msgstr "SAHRAVIA est née d’un profond amour pour Djanet, une petite ville oasis du sud-est du Sahara algérien."
+
+msgid "Days there are slow and quiet, and the land is at its most beautiful."
+msgstr "Les journées y sont lentes et silencieuses, et la terre y est à son plus beau."
+
+msgid ""
+"Picture golden dunes and red sand, huge sandstone towers, prehistoric rock "
+"art and a night sky full of stars. Add the welcome of Tuareg hosts and the "
+"simple routine of camp life."
+msgstr "Imaginez des dunes dorées et du sable rouge, d’immenses tours de grès, un art rupestre préhistorique et un ciel nocturne rempli d’étoiles. Ajoutez l’accueil des hôtes touaregs et la vie simple du camp."
+
+msgid ""
+"Djanet is not simply a destination. It is a place that stays with you long "
+"after you leave."
+msgstr "Djanet n’est pas une simple destination. C’est un lieu qui reste en vous longtemps après votre départ."
+
+msgid ""
+"That bond is why I started SAHRAVIA. I want to share the Algerian Sahara "
+"with the world."
+msgstr "C’est de ce lien qu’est née SAHRAVIA. Je veux partager le Sahara algérien avec le monde."
+
+msgid "A name with meaning"
+msgstr "Un nom qui a du sens"
+
+msgid "Arabic · desert"
+msgstr "Arabe · désert"
+
+msgid "Latin · path"
+msgstr "Latin · chemin"
+
+msgid ""
+"SAHRAVIA joins the Arabic word Sahra, desert, and the Latin word Via, path. "
+"It names a way through the desert."
+msgstr "SAHRAVIA réunit le mot arabe Sahra, désert, et le mot latin Via, chemin. Le nom désigne un chemin à travers le désert."
+
+msgid ""
+"The name also sounds like Sahrawia, a woman of the Sahara. For us she stands "
+"for strength, freedom and a bond with the land."
+msgstr "Le nom évoque aussi Sahrawia, une femme du Sahara. Pour nous, elle incarne la force, la liberté et le lien avec la terre."
+
+msgid "How we work"
+msgstr "Notre fonctionnement"
+
+msgid "From first message to departure."
+msgstr "Du premier message au départ."
+
+msgid ""
+"SAHRAVIA is based in Valencia, Spain. Licensed Algerian operators run the "
+"journeys and handle contracts, bookings and payments."
+msgstr "SAHRAVIA est basée à Valence, en Espagne. Des opérateurs algériens agréés organisent les voyages et gèrent les contrats, les réservations et les paiements."
+
+msgid ""
+"What to know before a Sahara journey in Algeria: season, fitness, visa on "
+"arrival and planning."
+msgstr "Ce qu’il faut savoir avant un voyage dans le Sahara algérien : saison, condition physique, visa à l’arrivée et préparation."
+
+msgid "Before you go."
+msgstr "Avant de partir."
+
+msgid "Questions and answers"
+msgstr "Questions et réponses"
+
+msgid "Dunes and sandstone at Bouhediane, Tadrart Rouge"
+msgstr "Dunes et grès à Bouhediane, Tadrart Rouge"
+
+msgid "Send us your dates and we plan the rest with you."
+msgstr "Envoyez-nous vos dates et nous préparons le reste avec vous."
+
+msgid "What the package covers."
+msgstr "Ce que couvre le forfait."
+
+msgid "How booking works"
+msgstr "Comment réserver"
+
+msgid "Three steps."
+msgstr "Trois étapes."
+
+msgid ""
+"Travel by 4×4, with a camel caravan or on foot, and sleep in a wild bivouac "
+"or a desert base camp."
+msgstr "Voyagez en 4×4, avec une caravane de dromadaires ou à pied, et dormez en bivouac sauvage ou dans un camp fixe."
+
+msgid "How you move,"
+msgstr "Comment vous voyagez,"
+
+msgid "where you sleep."
+msgstr "où vous dormez."
+
+msgid ""
+"There are three ways to cross the desert and two ways to spend the night. "
+"Each journey page shows which ones fit that route."
+msgstr "Il existe trois façons de traverser le désert et deux façons d’y passer la nuit. Chaque page de voyage indique celles qui conviennent à l’itinéraire."
+
+msgid "Part one"
+msgstr "Première partie"
+
+msgid "On these journeys:"
+msgstr "Sur ces voyages :"
+
+msgid "Part two"
+msgstr "Deuxième partie"
+
+msgid "Two ways to sleep in the desert."
+msgstr "Deux façons de dormir dans le désert."
+
+msgid "4×4 expedition"
+msgstr "Expédition en 4×4"
+
+msgid "A 4×4 vehicle in the Tikoubaouine desert near Djanet"
+msgstr "Un 4×4 dans le désert de Tikoubaouine, près de Djanet"
+
+msgid ""
+"Reach remote sites by 4×4, with walks along the way and a mobile camp each "
+"night."
+msgstr "Rejoignez des sites isolés en 4×4, avec des marches en chemin et un camp mobile chaque soir."
+
+msgid "Easy, with short walks each day."
+msgstr "Facile, avec de courtes marches chaque jour."
+
+msgid "Camel trek"
+msgstr "Méharée"
+
+msgid "A camel caravan crossing Saharan dunes"
+msgstr "Une caravane de dromadaires traversant les dunes du Sahara"
+
+msgid ""
+"Travel at the pace of a dromedary caravan. Walking and riding options depend "
+"on the route."
+msgstr "Voyagez au rythme d’une caravane de dromadaires. La part de marche et de monte dépend de l’itinéraire."
+
+msgid "Moderate, with several hours of walking or riding each day."
+msgstr "Modéré, avec plusieurs heures de marche ou de monte par jour."
+
+msgid "Deep trek"
+msgstr "Grand trek"
+
+msgid "The sandstone labyrinth of Sefar, Tassili n’Ajjer"
+msgstr "Le labyrinthe de grès de Sefar, Tassili n’Ajjer"
+
+msgid ""
+"Hike for several days on the Tassili plateau. Pack donkeys carry the "
+"equipment."
+msgstr "Randonnez plusieurs jours sur le plateau du Tassili. Des ânes portent le matériel."
+
+msgid "Demanding, for fit and experienced walkers."
+msgstr "Exigeant, pour marcheurs entraînés et expérimentés."
+
+msgid "Immersive"
+msgstr "Immersif"
+
+msgid "Wild bivouac"
+msgstr "Bivouac sauvage"
+
+msgid "Sandstone towers of Tassili n’Ajjer under the night sky"
+msgstr "Tours de grès du Tassili n’Ajjer sous le ciel nocturne"
+
+msgid ""
+"You sleep in mobile tents, eat around the campfire and camp far from any "
+"village."
+msgstr "Vous dormez sous des tentes mobiles, mangez autour du feu et campez loin de tout village."
+
+msgid "More comfort"
+msgstr "Plus de confort"
+
+msgid "Desert base camp"
+msgstr "Camp fixe dans le désert"
+
+msgid "Fixed tents of a desert base camp among the dunes"
+msgstr "Tentes fixes d’un camp dans les dunes"
+
+msgid ""
+"The camp has fixed tents with shared toilets and showers. It suits families "
+"with children."
+msgstr "Le camp a des tentes fixes avec toilettes et douches communes. Il convient aux familles avec enfants."
+
+msgid "The Red Sahara"
+msgstr "Le Sahara rouge"
+
+msgid "Orange sands of Tadrart Rouge framed by a rock arch"
+msgstr "Sables orangés de la Tadrart Rouge encadrés par une arche rocheuse"
+
+msgid ""
+"Tadrart Rouge has red dunes, carved sandstone, natural arches and rock art. "
+"You explore by 4×4, with walks and wild bivouacs."
+msgstr "La Tadrart Rouge offre des dunes rouges, des grès sculptés, des arches naturelles et de l’art rupestre. Vous l’explorez en 4×4, avec des marches et des bivouacs sauvages."
+
+msgid ""
+"Tadrart Rouge lies south-east of Djanet, in the Tassili n’Ajjer national "
+"park. Its orange and red dunes pile up against black sandstone cliffs."
+msgstr "La Tadrart Rouge se trouve au sud-est de Djanet, dans le parc national du Tassili n’Ajjer. Ses dunes orange et rouges s’adossent à des falaises de grès noir."
+
+msgid ""
+"You travel by 4×4 between sites and walk at each stop: to rock arches, to "
+"engravings left by herders thousands of years ago, and up the dunes of Moul "
+"N’Aga at sunset."
+msgstr "Vous circulez en 4×4 d’un site à l’autre et marchez à chaque étape : vers des arches rocheuses, vers des gravures laissées par des pasteurs il y a des milliers d’années, et sur les dunes de Moul N’Aga au coucher du soleil."
+
+msgid "5 exploration days, 6 nights"
+msgstr "5 jours d’exploration, 6 nuits"
+
+msgid "The Hidden Sahara"
+msgstr "Le Sahara caché"
+
+msgid "A Tuareg traveller beneath a sandstone arch at Tikoubaouine"
+msgstr "Un voyageur touareg sous une arche de grès à Tikoubaouine"
+
+msgid ""
+"Tikoubaouine has natural arches, quiet valleys and few other travellers. Go "
+"by 4×4, or on a camel-assisted trek where the route allows."
+msgstr "Tikoubaouine offre des arches naturelles, des vallées paisibles et peu de voyageurs. Partez en 4×4, ou en randonnée accompagnée de dromadaires là où l’itinéraire le permet."
+
+msgid ""
+"Tikoubaouine is a maze of sandstone towers and arches near Djanet. Wind has "
+"carved the rock into these shapes."
+msgstr "Tikoubaouine est un dédale de tours et d’arches de grès près de Djanet. Le vent a sculpté la roche en ces formes."
+
+msgid ""
+"Choose the 4×4 for more ground in less time, or join a camel-assisted trek "
+"and cross the valleys on foot at the caravan’s pace."
+msgstr "Choisissez le 4×4 pour couvrir plus de terrain en moins de temps, ou rejoignez une randonnée chamelière et traversez les vallées à pied, au rythme de la caravane."
+
+msgid "The Lost World"
+msgstr "Le monde perdu"
+
+msgid "Pack animals among the sandstone cliffs of Tassili n’Ajjer"
+msgstr "Animaux de bât parmi les falaises de grès du Tassili n’Ajjer"
+
+msgid ""
+"Walk into the sandstone labyrinth of Tassili n’Ajjer with local guides. Pack "
+"donkeys carry the expedition equipment."
+msgstr "Entrez à pied dans le labyrinthe de grès du Tassili n’Ajjer avec des guides locaux. Des ânes portent le matériel de l’expédition."
+
+msgid ""
+"Sefar is on the Tassili n’Ajjer plateau, a UNESCO World Heritage site. Its "
+"sandstone corridors hold some of the oldest rock paintings in the Sahara."
+msgstr "Sefar se trouve sur le plateau du Tassili n’Ajjer, inscrit au patrimoine mondial de l’UNESCO. Ses couloirs de grès abritent certaines des plus anciennes peintures rupestres du Sahara."
+
+msgid ""
+"The plateau has no road. You climb up on foot with local guides, and pack "
+"donkeys carry the camp. Choose 5 days to see the main sites, or 9 days to "
+"reach more remote ones."
+msgstr "Aucune route ne mène au plateau. Vous y montez à pied avec des guides locaux, et des ânes portent le camp. Choisissez 5 jours pour les sites principaux, ou 9 jours pour atteindre des sites plus reculés."
+
+msgid "5 exploration days, 6 nights, or 9 exploration days, 10 nights"
+msgstr "5 jours d’exploration et 6 nuits, ou 9 jours d’exploration et 10 nuits"
+
+msgid "9 exploration days, 10 nights"
+msgstr "9 jours d’exploration, 10 nuits"
+
+msgid "Travel"
+msgstr "Transport"
+
+msgid ""
+"Return domestic flights between Algiers and Djanet, airport transfers and "
+"transport on the route."
+msgstr "Vols intérieurs aller-retour entre Alger et Djanet, transferts aéroport et transport sur l’itinéraire."
+
+msgid "Stay and eat"
+msgstr "Hébergement et repas"
+
+msgid ""
+"Accommodation on the programme, camping equipment, full-board meals and "
+"drinking water."
+msgstr "Hébergement prévu au programme, matériel de camping, pension complète et eau potable."
+
+msgid "Explore"
+msgstr "Exploration"
+
+msgid "Local guides, expedition logistics, permits and site fees."
+msgstr "Guides locaux, logistique de l’expédition, permis et droits d’entrée sur les sites."
+
+msgid ""
+"Not included unless the operator’s quote says so: international flights, "
+"visas, personal and evacuation insurance, tips and the Algiers extension."
+msgstr "Non compris, sauf mention dans le devis de l’opérateur : vols internationaux, visas, assurance personnelle et rapatriement, pourboires et extension à Alger."
+
+msgid "Departure calendar"
+msgstr "Calendrier des départs"
+
+msgid ""
+"Departures run from mid-September to mid-April. Ask us for the next dates on "
+"the route you like."
+msgstr "Les départs ont lieu de mi-septembre à mi-avril. Demandez-nous les prochaines dates sur l’itinéraire qui vous plaît."
+
+msgid "Best time to visit"
+msgstr "Meilleure période"
+
+msgid ""
+"From mid-September to mid-April, the Sahara has warm days and cool, clear "
+"nights under the stars."
+msgstr "De mi-septembre à mi-avril, le Sahara offre des journées douces et des nuits fraîches et claires sous les étoiles."
+
+msgid "Fitness and equipment"
+msgstr "Condition physique et équipement"
+
+msgid ""
+"Choose between gentle desert exploration and multi-day treks. You get "
+"practical advice and an equipment list before departure."
+msgstr "Choisissez entre une exploration tranquille du désert et des treks de plusieurs jours. Vous recevez des conseils pratiques et une liste d’équipement avant le départ."
+
+msgid "Visa and entry requirements"
+msgstr "Visa et conditions d’entrée"
+
+msgid ""
+"Eligible travellers can use a simplified visa-on-arrival procedure, subject "
+"to prior approval. Your visa is issued when you land in Algiers. Visa fees "
+"apply."
+msgstr "Les voyageurs éligibles peuvent bénéficier d’une procédure simplifiée de visa à l’arrivée, sous réserve d’une autorisation préalable. Le visa est délivré à votre arrivée à Alger. Des frais de visa s’appliquent."
+
+msgid "Planning your journey"
+msgstr "Préparer votre voyage"
+
+msgid ""
+"Confirm your journey at least one month before departure. The entry "
+"authorisations and travel arrangements need that time."
+msgstr "Confirmez votre voyage au moins un mois avant le départ. Les autorisations d’entrée et l’organisation du voyage demandent ce délai."
+
+msgid "You write to us"
+msgstr "Vous nous écrivez"
+
+msgid ""
+"Send the enquiry form or a WhatsApp message with your route, dates and group "
+"size."
+msgstr "Envoyez le formulaire ou un message WhatsApp avec votre itinéraire, vos dates et la taille du groupe."
+
+msgid "We reply"
+msgstr "Nous répondons"
+
+msgid "We answer your questions and shape the trip with you."
+msgstr "Nous répondons à vos questions et construisons le voyage avec vous."
+
+msgid "A licensed partner confirms"
+msgstr "Un partenaire agréé confirme"
+
+msgid ""
+"A licensed Algerian operator sends the final programme, the price and the "
+"contract."
+msgstr "Un opérateur algérien agréé vous envoie le programme définitif, le prix et le contrat."
+
+msgid "Preferred month"
+msgstr "Mois souhaité"
+
+msgid "Travellers"
+msgstr "Voyageurs"
+
+msgid "Add two days in Algiers"
+msgstr "Ajouter deux jours à Alger"
+
+msgid "The Casbah, the white city and Mediterranean food"
+msgstr "La Casbah, la ville blanche et la cuisine méditerranéenne"
+
+msgid "Your name"
+msgstr "Votre nom"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Phone or WhatsApp"
+msgstr "Téléphone ou WhatsApp"
+
+msgid "Notes"
+msgstr "Remarques"
+
+msgid "Interests, pace, special requests…"
+msgstr "Centres d’intérêt, rythme, demandes particulières…"
+
+msgid "I agree that SAHRAVIA uses these details to answer my enquiry."
+msgstr "J’accepte que SAHRAVIA utilise ces informations pour répondre à ma demande."
+
+msgid "A mix of both"
+msgstr "Un mélange des deux"
+
+msgid "Please remove the links from your message."
+msgstr "Veuillez retirer les liens de votre message."
+
+msgid "Choose a month."
+msgstr "Choisissez un mois."
+
+#, python-format
+msgid "On this journey you can travel by: %(ways)s."
+msgstr "Modes de déplacement possibles sur ce voyage : %(ways)s."
+
+msgid "The 9-day trek is available for Sefar only."
+msgstr "Le trek de 9 jours n’existe que pour Sefar."
+
+msgid "Please confirm you are not a robot and send the form again."
+msgstr "Veuillez confirmer que vous n’êtes pas un robot et renvoyer le formulaire."

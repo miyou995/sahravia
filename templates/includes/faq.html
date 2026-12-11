@@ -1,0 +1,2 @@
+{% for item in items %}<details{% if forloop.first and open_first %} open{% endif %}><summary><span class="i">{{ forloop.counter|stringformat:"02d" }}</span>{{ item.q }}<span class="pm"></span></summary><p>{{ item.a }}</p></details>
+{% endfor %}

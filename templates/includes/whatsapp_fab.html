@@ -1,0 +1,2 @@
+{% load i18n site_tags %}{% translate "Hello SAHRAVIA, I would like information about a Sahara journey." as wa_msg %}
+<a class="wa-fab" href="{% whatsapp_url wa_msg %}" target="_blank" rel="noopener" aria-label="{% translate 'Message us on WhatsApp' %}">{% include "includes/icon.html" with name="whatsapp" size=26 %}</a>

@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% load i18n static %}
+{% block title %}{% translate "Journeys" %}{% endblock %}
+{% block description %}{% translate "Compare the three SAHRAVIA journeys: Tadrart Rouge, Tikoubaouine and Sefar." %}{% endblock %}
+{% block content %}
+{% translate "Journeys" as eyebrow %}{% translate "Three journeys," as t %}{% translate "all from Djanet." as t_em %}{% translate "Each route starts and ends in Djanet. Pick the one that fits your pace, or ask us to help you choose." as lead %}
+{% include "includes/page_hero.html" with image="images/tadrart-rouge.jpg" alt="" eyebrow=eyebrow title=t title_em=t_em lead=lead short=True %}
+
+<section class="tight-top">
+  <div class="wrap">
+    <div class="grid">
+      {% for j in journeys %}{% include "includes/journey_card.html" with j=j delay=forloop.counter0 %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">{% translate "Side by side" %}</div><h2>{% translate "Which journey is yours?" %}</h2></div></div>
+    <div class="table-wrap reveal">
+      <table class="compare">
+        <thead>
+          <tr><th scope="col"><span class="sr">{% translate "Journey" %}</span></th>{% for j in journeys %}<th scope="col"><a href="{% url 'website:journey' j.slug %}">{{ j.region }}</a><small>{{ j.title }}</small></th>{% endfor %}</tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">{% translate "Duration" %}</th>{% for j in journeys %}<td>{{ j.duration }}</td>{% endfor %}</tr>
+          <tr><th scope="row">{% translate "How you travel" %}</th>{% for j in journeys %}<td>{% for w in j.ways_list %}{{ w.name }}{% if not forloop.last %}, {% endif %}{% endfor %}</td>{% endfor %}</tr>
+          <tr><th scope="row">{% translate "Effort" %}</th>{% for j in journeys %}<td>{% for w in j.ways_list %}{{ w.effort }}{% if not forloop.last %}<br>{% endif %}{% endfor %}</td>{% endfor %}</tr>
+          <tr><th scope="row">{% translate "Where you sleep" %}</th>{% for j in journeys %}<td>{% for s in j.stays_list %}{{ s.name }}{% if not forloop.last %}, {% endif %}{% endfor %}</td>{% endfor %}</tr>
+          <tr><th scope="row">{% translate "Season" %}</th>{% for j in journeys %}<td>{{ season }}</td>{% endfor %}</tr>
+          <tr><th scope="row"></th>{% for j in journeys %}<td><a class="link" href="{% url 'website:journey' j.slug %}">{% translate "See this journey" %} →</a></td>{% endfor %}</tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">{% translate "These are proposed itineraries. The local operator confirms the final programme." %}</p>
+  </div>
+</section>
+
+{% include "includes/cta_band.html" %}
+{% endblock %}

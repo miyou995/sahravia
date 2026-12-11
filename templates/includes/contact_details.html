@@ -1,0 +1,6 @@
+{% load i18n site_tags %}
+<address class="contact-info{% if dark %} on-dark{% endif %}">
+  <div>{% include "includes/icon.html" with name="pin" %}<span>Calle Marina Alta, 6<br>Escalera 2, Puerta 4<br>46015 Valencia, {% translate "Spain" %}</span></div>
+  <div>{% include "includes/icon.html" with name="phone" %}<span><a href="tel:{{ phone_link }}">{{ phone_display }}</a></span></div>
+  <div>{% include "includes/icon.html" with name="whatsapp" %}<span><a href="{% whatsapp_url %}" target="_blank" rel="noopener">{% translate "Message us on WhatsApp" %}</a></span></div>
+</address>

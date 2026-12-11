@@ -1,0 +1,16 @@
+{% load i18n static %}
+<article class="card reveal{% if delay %} d{{ delay }}{% endif %}">
+  <a class="card-link" href="{% url 'website:journey' j.slug %}">
+    <div class="art">
+      <img src="{% static j.image %}" alt="{{ j.alt }}" loading="lazy" decoding="async">
+      <span class="num">{{ j.num }}</span>
+    </div>
+    <div class="card-body">
+      <div class="eyebrow">{{ j.region }}</div>
+      <h3>{{ j.title }}</h3>
+      <p>{{ j.summary }}</p>
+      <div class="meta">{% include "includes/icon.html" with name="sun" size=16 %}{{ j.duration }}</div>
+      <span class="link">{% translate "See this journey" %} →</span>
+    </div>
+  </a>
+</article>

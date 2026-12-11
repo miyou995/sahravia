@@ -1,0 +1,38 @@
+{% load i18n static site_tags %}
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="foot-brand" href="{% url 'website:home' %}"><img src="{% static 'images/logo-icon.png' %}" alt="" class="logo-icon" width="585" height="339" loading="lazy"><img src="{% static 'images/logo-text.png' %}" alt="SAHRAVIA" class="logo-text" width="650" height="112" loading="lazy"></a>
+        <p class="foot-name">{% translate "SAHRAVIA, Algerian desert experiences" %}</p>
+        <p class="foot-tag">{% translate "Rooted in the Sahara. Open to the world." %}</p>
+      </div>
+      <div class="foot-cols">
+        <div>
+          <h2 class="foot-h">{% translate "Journeys" %}</h2>
+          <ul class="foot-list">
+            {% for j in nav_journeys %}<li><a href="{% url 'website:journey' j.slug %}">{{ j.region }}</a></li>{% endfor %}
+            <li><a href="{% url 'website:algiers' %}">{% translate "Algiers extension" %}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="foot-h">SAHRAVIA</h2>
+          <ul class="foot-list">
+            <li><a href="{% url 'website:ways_and_stays' %}">{% translate "Ways and stays" %}</a></li>
+            <li><a href="{% url 'website:travel_guide' %}">{% translate "Travel guide" %}</a></li>
+            <li><a href="{% url 'website:our_story' %}">{% translate "Our story" %}</a></li>
+            <li><a href="{% url 'website:enquire' %}">{% translate "Enquire" %}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="foot-h">{% translate "Contact" %}</h2>
+          {% include "includes/contact_details.html" with dark=True %}
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>{% translate "Licensed local travel partners handle all bookings and payments." %}</span>
+      <span><a href="{% url 'website:legal' %}">{% translate "Legal notice, privacy and photo credits" %}</a> · © {% now "Y" %} SAHRAVIA</span>
+    </div>
+  </div>
+</footer>

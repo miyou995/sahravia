@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% load i18n static %}
+{% block title %}{% translate "Travel guide" %}{% endblock %}
+{% block description %}{% translate "What to know before a Sahara journey in Algeria: season, fitness, visa on arrival and planning." %}{% endblock %}
+{% block content %}
+{% translate "Travel guide" as eyebrow %}{% translate "Before you go." as t %}
+{% include "includes/page_hero.html" with image="images/guide-bouhediane.jpg" alt="" eyebrow=eyebrow title=t short=True %}
+
+<section class="tight-top">
+  <div class="wrap guide">
+    <div class="head reveal"><div><div class="eyebrow">{% translate "Questions and answers" %}</div><h2>{% translate "Good to know." %}</h2>
+      <figure class="guide-img"><img src="{% static 'images/guide-bouhediane.jpg' %}" alt="{% translate 'Dunes and sandstone at Bouhediane, Tadrart Rouge' %}" loading="lazy" decoding="async"></figure></div></div>
+    <div class="reveal d1">
+      {% include "includes/faq.html" with items=faq open_first=True %}
+      <p class="guide-end">{% translate "Send us your dates and we plan the rest with you." %}</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">{% translate "All-inclusive package" %}</div><h2>{% translate "What the package covers." %}</h2></div></div>
+    {% include "includes/included.html" %}
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">{% translate "How booking works" %}</div><h2>{% translate "Three steps." %}</h2></div></div>
+    <ol class="steps reveal">
+      {% for step in steps %}<li><span class="step-n">{{ forloop.counter }}</span><h3>{{ step.title }}</h3><p>{{ step.text }}</p></li>{% endfor %}
+    </ol>
+  </div>
+</section>
+
+{% include "includes/cta_band.html" %}
+{% endblock %}
