@@ -1,6 +1,6 @@
 # SAHRAVIA: Algerian desert experiences
 
-Django 6.1 website for SAHRAVIA. Multi-page, in English, French and Spanish, with an enquiry form that emails the owner. No database models: the content lives in `website/content.py`.
+Django 5.2 website for SAHRAVIA. Multi-page, in English, French and Spanish, with an enquiry form that emails the owner. No database models: the content lives in `website/content.py`.
 
 ## Layout
 
@@ -32,7 +32,7 @@ Django 6.1 website for SAHRAVIA. Multi-page, in English, French and Spanish, wit
 ## Run locally
 
 ```bash
-python3.12 -m venv .venv
+python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 printf 'DEBUG=True\nSECRET_KEY=dev\n' > .env
 .venv/bin/python manage.py compilemessages --ignore=.venv
@@ -45,10 +45,10 @@ Run the tests with `.venv/bin/python manage.py test website`.
 
 ## Deploy on cPanel
 
-Django 6.1 needs Python 3.12 or newer. Check that "Setup Python App" offers it.
+Django 5.2 needs Python 3.10 or newer. Check that "Setup Python App" offers it.
 
 1. Upload the project without `.venv`, `.env` and `logs/`.
-2. In **Setup Python App**, create an app: Python 3.12 or newer, application root set to the project folder, application URL set to your domain, startup file `passenger_wsgi.py`, entry point `application`.
+2. In **Setup Python App**, create an app: Python 3.10 or newer, application root set to the project folder, application URL set to your domain, startup file `passenger_wsgi.py`, entry point `application`.
 3. Create a mailbox in **Email Accounts**, for example `contact@sahravia.com`.
 4. Copy `.env.example` to `.env` in the project folder and fill it in. Generate `SECRET_KEY` with `python -c "import secrets; print(secrets.token_urlsafe(50))"`.
 5. In the app's terminal, activate the virtualenv that cPanel shows, then run:
