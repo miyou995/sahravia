@@ -26,7 +26,7 @@ Django 5.2 website for SAHRAVIA. Multi-page, in English, French and Spanish, wit
 - `/journeys/` and `/journeys/<tadrart-rouge|tikoubaouine|sefar>/`
 - `/ways-and-stays/`, `/algiers/`, `/our-story/`, `/travel-guide/`
 - `/enquire/` and `/enquire/sent/`. Links can pre-fill the form: `/enquire/?journey=sefar&duration=9&algiers=1`
-- `/legal/`: legal notice, privacy, photo credits
+- `/legal/`: legal notice, privacy
 - `/sitemap.xml`, `/robots.txt`
 
 ## Run locally

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 18:20+0100\n"
+"POT-Creation-Date: 2026-12-19 16:47+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,8 +17,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? "
 "1 : 2;\n"
+
 msgid "English"
-msgstr ""
+msgstr "Inglés"
 
 msgid "French"
 msgstr "Francés"
@@ -42,6 +43,12 @@ msgstr "Ir al contenido"
 
 msgid "Spain"
 msgstr "España"
+
+msgid "Algeria"
+msgstr "Argelia"
+
+msgid "Algiers"
+msgstr "Argel"
 
 msgid "Message us on WhatsApp"
 msgstr "Escríbenos por WhatsApp"
@@ -96,17 +103,15 @@ msgstr "Contacto"
 msgid "Licensed local travel partners handle all bookings and payments."
 msgstr "Socios de viaje locales autorizados gestionan todas las reservas y los pagos."
 
-msgid "Legal notice, privacy and photo credits"
-msgstr "Aviso legal, privacidad y créditos de fotos"
+#| msgid "Legal notice and privacy"
+msgid "Legal notice, privacy"
+msgstr "Aviso legal, privacidad"
 
 msgid "SAHRAVIA home"
 msgstr "Inicio de SAHRAVIA"
 
 msgid "Main"
 msgstr "Principal"
-
-msgid "Algiers"
-msgstr "Argel"
 
 msgid "Language"
 msgstr "Idioma"
@@ -223,9 +228,6 @@ msgstr "Encuentra tu Sáhara"
 
 msgid "Sand dunes at Moul N’Aga, Tadrart Rouge"
 msgstr "Dunas de Moul N’Aga, Tadrart Rouge"
-
-msgid "Algeria"
-msgstr "Argelia"
 
 msgid "Find your"
 msgstr "Encuentra tu"
@@ -481,14 +483,6 @@ msgid ""
 "Cloudflare receives your IP address for this check."
 msgstr "El formulario usa Cloudflare Turnstile para distinguir a las personas de los robots. Cloudflare recibe tu dirección IP para esta comprobación."
 
-msgid "Photo credits"
-msgstr "Créditos de fotos"
-
-msgid ""
-"Photos from Wikimedia Commons, used under the licences shown. Some images "
-"were resized and cropped."
-msgstr "Fotos de Wikimedia Commons, usadas con las licencias indicadas. Algunas imágenes se han redimensionado y recortado."
-
 msgid ""
 "SAHRAVIA began with a love for Djanet, an oasis town in the Algerian Sahara."
 msgstr "SAHRAVIA nació del amor por Djanet, un pueblo oasis del Sáhara argelino."
@@ -642,7 +636,7 @@ msgid "Deep trek"
 msgstr "Gran travesía"
 
 msgid "Hikers and pack donkeys on a desert trail among sandstone peaks"
-msgstr "Senderistas y burros de carga en una senda del desierto, entre picos de arenisca"
+msgstr "Senderistas y burros de carga en un sendero del desierto, entre picos de arenisca"
 
 msgid ""
 "Hike for several days on the Tassili plateau. Pack donkeys carry the "
@@ -673,7 +667,7 @@ msgid "Desert base camp"
 msgstr "Campamento base en el desierto"
 
 msgid "Fixed tents of a desert base camp between sandstone cliffs"
-msgstr "Tiendas fijas de un campamento base entre acantilados de arenisca"
+msgstr "Tiendas fijas de un campamento base en el desierto, entre acantilados de arenisca"
 
 msgid ""
 "The camp has fixed tents with shared toilets and showers. It suits families "
