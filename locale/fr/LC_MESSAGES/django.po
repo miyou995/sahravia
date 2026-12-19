@@ -672,8 +672,8 @@ msgstr "Plus de confort"
 msgid "Desert base camp"
 msgstr "Camp fixe dans le désert"
 
-msgid "Fixed tents of a desert base camp among the dunes"
-msgstr "Tentes fixes d’un camp dans les dunes"
+msgid "Fixed tents of a desert base camp between sandstone cliffs"
+msgstr "Tentes fixes d’un camp au pied de falaises de grès"
 
 msgid ""
 "The camp has fixed tents with shared toilets and showers. It suits families "

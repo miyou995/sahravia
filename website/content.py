@@ -52,7 +52,7 @@ STAYS = {
         "tag": _("More comfort"),
         "name": _("Desert base camp"),
         "image": "images/stay-camp.jpg",
-        "alt": _("Fixed tents of a desert base camp among the dunes"),
+        "alt": _("Fixed tents of a desert base camp between sandstone cliffs"),
         "text": _("The camp has fixed tents with shared toilets and showers. It suits families with children."),
     },
 }
