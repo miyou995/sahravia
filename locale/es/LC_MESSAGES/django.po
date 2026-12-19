@@ -641,8 +641,8 @@ msgstr "Moderado, con varias horas de caminata o de monta al día."
 msgid "Deep trek"
 msgstr "Gran travesía"
 
-msgid "The sandstone labyrinth of Sefar, Tassili n’Ajjer"
-msgstr "El laberinto de arenisca de Sefar, Tassili n’Ajjer"
+msgid "Hikers and pack donkeys on a desert trail among sandstone peaks"
+msgstr "Senderistas y burros de carga en una senda del desierto, entre picos de arenisca"
 
 msgid ""
 "Hike for several days on the Tassili plateau. Pack donkeys carry the "

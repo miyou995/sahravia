@@ -111,9 +111,10 @@
  "images/way-trek.jpg": {
   "files": {
    "480": "images/opt/way-trek-480.webp",
-   "720": "images/opt/way-trek-720.webp"
+   "960": "images/opt/way-trek-960.webp",
+   "1086": "images/opt/way-trek-1086.webp"
   },
-  "height": 960,
-  "width": 720
+  "height": 1448,
+  "width": 1086
  }
 }

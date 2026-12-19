@@ -32,7 +32,7 @@ WAYS = {
         "numeral": "iii.",
         "name": _("Deep trek"),
         "image": "images/way-trek.jpg",
-        "alt": _("The sandstone labyrinth of Sefar, Tassili n’Ajjer"),
+        "alt": _("Hikers and pack donkeys on a desert trail among sandstone peaks"),
         "text": _("Hike for several days on the Tassili plateau. Pack donkeys carry the equipment."),
         "effort": _("Demanding, for fit and experienced walkers."),
     },
