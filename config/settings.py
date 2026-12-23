@@ -117,6 +117,7 @@ CONTACT_EMAIL = os.environ.get("CONTACT_EMAIL", EMAIL_HOST_USER)
 WHATSAPP_NUMBER = os.environ.get("WHATSAPP_NUMBER", "34619917160")
 PHONE_DISPLAY = os.environ.get("PHONE_DISPLAY", "+34 619 91 71 60")
 PHONE_LINK = os.environ.get("PHONE_LINK", "+34619917160")
+INSTAGRAM_USERNAME = os.environ.get("INSTAGRAM_USERNAME", "sahravvia")
 
 # Spam protection for the enquiry form. Turnstile is used only when both keys are set.
 TURNSTILE_SITE_KEY = os.environ.get("TURNSTILE_SITE_KEY", "")

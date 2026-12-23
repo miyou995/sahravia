@@ -1,8 +1,9 @@
 {% load i18n site_tags %}
 <address class="contact-info{% if dark %} on-dark{% endif %}">
   <div>{% include "includes/icon.html" with name="pin" %}<span>Calle Marina Alta, 6<br>46015 Valencia, {% translate "Spain" %}</span></div>
-  {% if algeria_offices %}<div>{% include "includes/icon.html" with name="pin" %}<span>59000 Djanet<br>{% translate "Algeria" %}</span></div>
-  <div>{% include "includes/icon.html" with name="pin" %}<span>1630 Hydra, {% translate "Algiers" %}<br>{% translate "Algeria" %}</span></div>{% endif %}
+  {% if algeria_offices %}<div>{% include "includes/icon.html" with name="pin" %}<span>Djanet, 59000<br>{% translate "Algeria" %}</span></div>
+  <div>{% include "includes/icon.html" with name="pin" %}<span>Hydra, 16030{% translate "Algiers" %}<br>{% translate "Algeria" %}</span></div>{% endif %}
   <div>{% include "includes/icon.html" with name="phone" %}<span><a href="tel:{{ phone_link }}">{{ phone_display }}</a></span></div>
   <div>{% include "includes/icon.html" with name="whatsapp" %}<span><a href="{% whatsapp_url %}" target="_blank" rel="noopener">{% translate "Message us on WhatsApp" %}</a></span></div>
+  <div>{% include "includes/icon.html" with name="instagram" %}<span><a href="https://www.instagram.com/{{ instagram_username }}/" target="_blank" rel="noopener" aria-label="Instagram @{{ instagram_username }}">@{{ instagram_username }}</a></span></div>
 </address>

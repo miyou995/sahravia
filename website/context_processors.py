@@ -17,5 +17,6 @@ def site(request):
         "whatsapp_number": settings.WHATSAPP_NUMBER,
         "phone_display": settings.PHONE_DISPLAY,
         "phone_link": settings.PHONE_LINK,
+        "instagram_username": settings.INSTAGRAM_USERNAME,
         "turnstile_site_key": settings.TURNSTILE_SITE_KEY,
     }
